@@ -55,7 +55,10 @@ A C++ library and ROS packages for interfacing with Segway Robotic Mobile Platfo
 
 ### Master's Research (2011–2012)
 
-<img class="project-img" src="https://i.imgur.com/tfk79tE.jpg" alt="ATRV Platform" loading="lazy" referrerpolicy="no-referrer">
+<figure class="project-figure">
+  <img class="project-img" src="/img/projects/atrv_platform.jpg" alt="ATRV Platform" loading="lazy">
+  <figcaption>ATRV Platform (<a href="https://i.imgur.com/tfk79tE.jpg">original source</a>)</figcaption>
+</figure>
 
 - Platform: Segway RMP200 ATV
 - Research Goal: 3D Reconstruction for Teleoperation
@@ -67,7 +70,10 @@ A C++ library and ROS packages for interfacing with Segway Robotic Mobile Platfo
 
 ### Army Corps AUXOS (2010–2012)
 
-<img class="project-img project-img-sm" src="https://i.imgur.com/MqYx0YE.jpg" alt="Autonomous RangerEV" loading="lazy" referrerpolicy="no-referrer">
+<figure class="project-figure project-figure-sm">
+  <img class="project-img project-img-sm" src="/img/projects/autonomous_rangerev.jpg" alt="Autonomous RangerEV" loading="lazy">
+  <figcaption>Autonomous RangerEV (<a href="https://i.imgur.com/MqYx0YE.jpg">original source</a>)</figcaption>
+</figure>
 
 <em>A</em>utonomous <em>U</em>ne<em>X</em>ploded <em>O</em>rdnance <em>S</em>urveillance System
 
@@ -75,7 +81,10 @@ A C++ library and ROS packages for interfacing with Segway Robotic Mobile Platfo
   - Segway RMP400
   - Polaris EV
 
-<img class="project-img project-img-sm" src="/img/mission_planning.png" alt="Path Planner" loading="lazy">
+<figure class="project-figure project-figure-sm">
+  <img class="project-img project-img-sm" src="/img/projects/mission_planning.png" alt="Path Planner" loading="lazy">
+  <figcaption>Path Planner (<a href="https://github.com/wjwwood/resume/blob/master/presentation/images/mission_planning.png">source</a>)</figcaption>
+</figure>
 
 - Videos:
   - [Autonomous RangerEV @ Fort Campbell](https://www.youtube.com/watch?v=ZR_1fw1NdBg)
@@ -83,7 +92,10 @@ A C++ library and ROS packages for interfacing with Segway Robotic Mobile Platfo
 
 ### Autonomous Lawnmower (2009–2012)
 
-<img class="project-img" src="https://i.imgur.com/XDrMsrD.jpg" alt="Automow 2012" loading="lazy" referrerpolicy="no-referrer">
+<figure class="project-figure">
+  <img class="project-img" src="/img/projects/automow_2012.jpg" alt="Automow 2012" loading="lazy">
+  <figcaption>Automow 2012 (<a href="https://i.imgur.com/XDrMsrD.jpg">original source</a>)</figcaption>
+</figure>
 
 - [2012 Paper](https://www.dropbox.com/s/p7n4gwlpoldmb9k/Auburn_Automow_Report_2012.pdf?dl=0)
 - [2012 Presentation](https://docs.google.com/presentation/d/1-wtMQB9F3JmLYvOXjHDWTVIRQ241ijQ1ppGtOiCNJys/present#slide=id.p)
@@ -94,13 +106,19 @@ A C++ library and ROS packages for interfacing with Segway Robotic Mobile Platfo
 
 <p class="project-note">Note: <code>http://robomow.ion.org/</code> is now defunct.</p>
 
-<img class="project-img" src="https://farm7.staticflickr.com/6210/6056466218_1f3d23ca02_z.jpg" alt="Automow 2011" loading="lazy">
+<figure class="project-figure">
+  <img class="project-img" src="/img/projects/automow_2011.jpg" alt="Automow 2011" loading="lazy">
+  <figcaption>Automow 2011 (<a href="https://farm7.staticflickr.com/6210/6056466218_1f3d23ca02_z.jpg">Flickr</a> &middot; <a href="https://web.archive.org/web/20140412015213id_/http://farm7.staticflickr.com/6210/6056466218_1f3d23ca02_z.jpg">archive</a>)</figcaption>
+</figure>
 
 - [2011 Qualification Video](https://www.youtube.com/watch?v=9k4S_0D6TCI)
 - [2011 Automow Presentation](https://www.dropbox.com/s/yy52jsxipr0shgo/automow-presentation-2011.pdf?dl=0)
 - [2011 Automow Report](https://www.dropbox.com/s/39b6liyeeriv5wj/auburn-automow-2011.pdf?dl=0)
 
-<img class="project-img" src="https://farm2.staticflickr.com/1108/4602791365_7553c742b6.jpg" alt="Automow 2010" loading="lazy">
+<figure class="project-figure">
+  <img class="project-img" src="/img/projects/automow_2010.jpg" alt="Automow 2010" loading="lazy">
+  <figcaption>Automow 2010, photo by <a href="https://ckhamken.github.io/">Chris Khamken</a> (<a href="https://www.flickr.com/photos/jckhamken/sets/72157623481904118/">Flickr</a> &middot; <a href="https://web.archive.org/web/20140411175611id_/http://farm2.staticflickr.com/1108/4602791365_7553c742b6.jpg">archive</a>)</figcaption>
+</figure>
 
 - [2010 Competition Overview](https://www.youtube.com/watch?v=Ndlm46tlYno)
 - [2010 Auburn Automow Report](https://www.dropbox.com/s/4ykmpfo3p37u89y/team-report-au-2010.pdf?dl=0)
@@ -109,14 +127,20 @@ A C++ library and ROS packages for interfacing with Segway Robotic Mobile Platfo
 
 ### Lunar Excavator (2010)
 
-<img class="project-img" src="https://i.imgur.com/NqxvbqB.jpg" alt="Lunar Excavator" loading="lazy" referrerpolicy="no-referrer">
+<figure class="project-figure">
+  <img class="project-img" src="/img/projects/lunar_excavator.jpg" alt="Lunar Excavator" loading="lazy">
+  <figcaption>Lunar Excavator (<a href="https://i.imgur.com/NqxvbqB.jpg">original source</a>)</figcaption>
+</figure>
 
 - [Excavator Entry Video](https://www.youtube.com/watch?v=ruQFH1k-lmY)
 - [Source Code](https://github.com/wjwwood/Auburn-Lunar-Excavator)
 
 ### [IEEE Southeastern Conference Student Hardware Competition 2009](https://web.archive.org/web/20110915003525/http://hardware.gt-ieee.org:80/southeastcon2009/hardware-competition) (2008–2009)
 
-<img class="project-img" src="https://farm4.staticflickr.com/3477/3305470658_6651c6787c_z.jpg" alt="IEEE Recycling Robot" loading="lazy">
+<figure class="project-figure">
+  <img class="project-img" src="/img/projects/ieee_recycling_robot.jpg" alt="IEEE Recycling Robot" loading="lazy">
+  <figcaption>IEEE Recycling Robot, photo by <a href="https://ckhamken.github.io/">Chris Khamken</a> (<a href="https://www.flickr.com/photos/jckhamken/sets/72157614361313436/">Flickr</a> &middot; <a href="https://web.archive.org/web/20140411123728id_/http://farm4.staticflickr.com/3477/3305470658_6651c6787c_z.jpg">archive</a>)</figcaption>
+</figure>
 
 - [Photo Stream](https://www.flickr.com/photos/jckhamken/sets/72157614361313436/)
 - [360-degree Video](https://www.youtube.com/watch?v=4Q9CIewJVJM)
