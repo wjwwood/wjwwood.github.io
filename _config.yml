@@ -1,4 +1,6 @@
 name: William Woodall
+title: William Woodall
+description: Personal website of William Woodall, Senior Software Engineer working on robotics and open-source software (ROS / ROS 2).
 markdown: kramdown
 highlighter: rouge
 
@@ -8,6 +10,7 @@ author:
   name: William Woodall
   email: wjwwood@gmail.com
   github: wjwwood
-  feedname: github/OZFQ
+  discourse: wjwwood
+  keybase: william
 
 include: [".well-known"]

@@ -1,106 +1,127 @@
 ---
 layout: default
 title: Projects
+description: Open-source robotics projects, publications, and archived academic work by William Woodall.
 ---
-This is where I try to keep track of my projects I have worked on, my [github page](https://github.com/wjwwood) is probably more up-to-date on average.
 
-### ROS 2.0
+# Projects
 
-I am a core developer for the [ROS 2.0](https://github.com/ros2/ros2) effort:
+This is a summary of projects I have worked on; my [GitHub profile](https://github.com/wjwwood) is usually more up to date.
 
-[github.com/ros2/ros2](https://github.com/ros2/ros2)
+## Open Source & Robotics
 
-[design.ros2.org](http://design.ros2.org/)
+### ROS 2
 
-### ROS
+I have been a core developer on [ROS 2](https://www.ros.org/) since the start of the effort and serve on the [ROS Project Management Committee (PMC)](https://docs.ros.org/en/rolling/The-ROS2-Project/Governance.html).
 
-I am a core developer of the [Robot Operating System](http://ros.org/wiki):
+- Source: [github.com/ros2](https://github.com/ros2)
+- Documentation: [docs.ros.org](https://docs.ros.org/en/rolling/)
+- Design & standards: [design.ros2.org](https://design.ros2.org/), [REP-2004](https://www.ros.org/reps/rep-2004.html), [REP-2007](https://www.ros.org/reps/rep-2007.html), [REP-2009](https://www.ros.org/reps/rep-2009.html), and draft [REP-2011](https://github.com/ros-infrastructure/rep/pull/358)
+- Paper: S. Macenski, T. Foote, B. Gerkey, C. Lalancette, and W. Woodall, *"Robot Operating System 2: Design, Architecture, and Uses In The Wild,"* *Science Robotics*, 2022 ([DOI](https://www.science.org/doi/10.1126/scirobotics.abm6074), [arXiv](https://arxiv.org/abs/2211.07752))
 
-[https://github.com/ros/](https://github.com/ros/)
+### NASA VIPER Lunar Rover
 
-[https://github.com/ros-infrastructure/](https://github.com/ros-infrastructure/)
+Supported NASA's [VIPER](https://science.nasa.gov/mission/viper/) (Volatiles Investigating Polar Exploration Rover) mission while at Open Robotics, helping integrate and harden ROS 2 for the rover's ground-based control and simulation stack:
 
-### Segway RMP Library
+- [science.nasa.gov/mission/viper](https://science.nasa.gov/mission/viper/)
 
-I created a library (and ROS nodes) for interfacing with Segway Robotic Mobile Platforms (RMP's):
+### ROS (ROS 1)
 
-[http://segwayrmp.github.com/libsegwayrmp/](http://segwayrmp.github.com/libsegwayrmp/)
+Core developer and maintainer of the original [Robot Operating System](https://www.ros.org/):
+
+- [github.com/ros](https://github.com/ros)
+- [github.com/ros-infrastructure](https://github.com/ros-infrastructure)
+
+### ROS Maintainer Agent Harness
+
+An open-source development harness for orchestrating AI coding agents to assist with ROS 2 maintenance, triage, and CI workflows:
+
+- [github.com/wjwwood/ros_maintainer_agent_harness](https://github.com/wjwwood/ros_maintainer_agent_harness)
 
 ### Serial Library
 
-I created a Serial (RS-232) library for C++ that is portable and light weight:
+A cross-platform, lightweight RS-232 serial port library written in C++:
 
-[http://wjwwood.github.com/serial/](http://wjwwood.github.com/serial/)
+- [github.com/wjwwood/serial](https://github.com/wjwwood/serial)
 
-### Masters Research (2011-2012)
+### Segway RMP Library
 
-<img style="width: 400px; margin-left: 0;" src="http://i.imgur.com/tfk79tE.jpg" alt="ATRV Platform"/>
+A C++ library and ROS packages for interfacing with Segway Robotic Mobile Platforms (RMPs):
 
- * Platform (Segway RMP200 ATV)
- * Research Goal: 3D Reconstruction for Teleoperation
- * Video: [Data Collection Run](http://www.youtube.com/watch?v=wt-IErsIWA0)
- * Sensors:
-  * Microsoft Kinect
-  * Sick LMS 151
+- Source: [github.com/segwayrmp/libsegwayrmp](https://github.com/segwayrmp/libsegwayrmp)
+- Documentation: [segwayrmp.github.io/libsegwayrmp](https://segwayrmp.github.io/libsegwayrmp/)
 
-### Army Corp. AUXOS (2010-2012)
+## Earlier Projects (Auburn University, 2008–2012)
 
-<img style="width: 250px; margin: 0; padding: 0;" src="http://i.imgur.com/MqYx0YE.jpg" alt="Autonomous RangerEV"/>
+### Master's Research (2011–2012)
 
-*A*utonomous *U*ne*X*ploded *O*rdinance *S*urveillance System
+<img class="project-img" src="https://i.imgur.com/tfk79tE.jpg" alt="ATRV Platform" loading="lazy" referrerpolicy="no-referrer">
 
- * Vehicles
-  * Segway RMP400
-  * Polaris EV
+- Platform: Segway RMP200 ATV
+- Research Goal: 3D Reconstruction for Teleoperation
+- Paper: W. J. Woodall and D. Bevly, *"Using the Microsoft Kinect for 3D Map Building and Teleoperation,"* IEEE/ION PLANS 2012 ([DOI](https://doi.org/10.1109/PLANS.2012.6236847))
+- Video: [Data Collection Run](https://www.youtube.com/watch?v=wt-IErsIWA0)
+- Sensors:
+  - Microsoft Kinect
+  - SICK LMS 151
 
-<img style="width: 250px; margin-left: 0;" src="http://wjwwood.github.com/resume/presentation/images/mission_planning.png" alt="Path Planner">
+### Army Corps AUXOS (2010–2012)
 
- * Videos
-  * [Autonomous RangerEV @ Fort Campbell](http://www.youtube.com/watch?v=ZR_1fw1NdBg)
-  * [Autonomous RangerEV @ Camp Sibert](https://www.youtube.com/watch?v=IelIV3S5l-8)
+<img class="project-img project-img-sm" src="https://i.imgur.com/MqYx0YE.jpg" alt="Autonomous RangerEV" loading="lazy" referrerpolicy="no-referrer">
 
-### Autonomous Lawnmower (2009-2012)
+<em>A</em>utonomous <em>U</em>ne<em>X</em>ploded <em>O</em>rdnance <em>S</em>urveillance System
 
-<img style="width: 400px; margin-left: 0;" src="http://i.imgur.com/XDrMsrD.jpg" alt="Automow 2012"/>
+- Vehicles:
+  - Segway RMP400
+  - Polaris EV
 
- * [2012 Paper](https://www.dropbox.com/s/p7n4gwlpoldmb9k/Auburn_Automow_Report_2012.pdf?dl=0)
- * [2012 Presenation](https://docs.google.com/presentation/d/1-wtMQB9F3JmLYvOXjHDWTVIRQ241ijQ1ppGtOiCNJys/present#slide=id.p)
- * [2012 Practice Run Video](http://www.youtube.com/watch?v=R7nLgYquECg)
- * [2012 Qualification Video](http://www.youtube.com/watch?v=7TJnGUTw9OY)
- * [2012 Michael's Photos](https://www.facebook.com/media/set/?set=a.270954306330378.63678.100002474318654&type=3&l=666e3574e8)
- * [2012 Source Code](https://github.com/Auburn-Automow/)
+<img class="project-img project-img-sm" src="/img/mission_planning.png" alt="Path Planner" loading="lazy">
 
-Note: `http://robomow.ion.org/` is now defunct.
+- Videos:
+  - [Autonomous RangerEV @ Fort Campbell](https://www.youtube.com/watch?v=ZR_1fw1NdBg)
+  - [Autonomous RangerEV @ Camp Sibert](https://www.youtube.com/watch?v=IelIV3S5l-8)
 
-<img style="width: 400px; margin-left: 0;" src="http://farm7.staticflickr.com/6210/6056466218_1f3d23ca02_z.jpg" alt="Automow 2011"/>
+### Autonomous Lawnmower (2009–2012)
 
- * [2011 Qualification Video](http://www.youtube.com/watch?v=9k4S_0D6TCI)
- * [2011 Automow Presentation](https://www.dropbox.com/s/yy52jsxipr0shgo/automow-presentation-2011.pdf?dl=0)
- * [2011 Automow Report](https://www.dropbox.com/s/39b6liyeeriv5wj/auburn-automow-2011.pdf?dl=0)
+<img class="project-img" src="https://i.imgur.com/XDrMsrD.jpg" alt="Automow 2012" loading="lazy" referrerpolicy="no-referrer">
 
-<img style="width: 400px; margin-left: 0;" src="http://farm2.staticflickr.com/1108/4602791365_7553c742b6.jpg" alt="Automow 2010"/>
+- [2012 Paper](https://www.dropbox.com/s/p7n4gwlpoldmb9k/Auburn_Automow_Report_2012.pdf?dl=0)
+- [2012 Presentation](https://docs.google.com/presentation/d/1-wtMQB9F3JmLYvOXjHDWTVIRQ241ijQ1ppGtOiCNJys/present#slide=id.p)
+- [2012 Practice Run Video](https://www.youtube.com/watch?v=R7nLgYquECg)
+- [2012 Qualification Video](https://www.youtube.com/watch?v=7TJnGUTw9OY)
+- [2012 Michael's Photos](https://www.facebook.com/media/set/?set=a.270954306330378.63678.100002474318654&type=3&l=666e3574e8)
+- [2012 Source Code](https://github.com/Auburn-Automow/)
 
- * [2010 Competition Overview](http://www.youtube.com/watch?v=Ndlm46tlYno)
- * [2010 Auburn Automow Report](https://www.dropbox.com/s/4ykmpfo3p37u89y/team-report-au-2010.pdf?dl=0)
- * [2010 Report Appendices](https://www.dropbox.com/s/10yzy2z0l186wfk/auburn-appendicies-2010.pdf?dl=0)
- * [2010 Photos](https://www.flickr.com/photos/jckhamken/sets/72157623481904118/) (courtesy of [Chris Khamken](http://www.chriskhamken.com/))
+<p class="project-note">Note: <code>http://robomow.ion.org/</code> is now defunct.</p>
 
+<img class="project-img" src="https://farm7.staticflickr.com/6210/6056466218_1f3d23ca02_z.jpg" alt="Automow 2011" loading="lazy">
+
+- [2011 Qualification Video](https://www.youtube.com/watch?v=9k4S_0D6TCI)
+- [2011 Automow Presentation](https://www.dropbox.com/s/yy52jsxipr0shgo/automow-presentation-2011.pdf?dl=0)
+- [2011 Automow Report](https://www.dropbox.com/s/39b6liyeeriv5wj/auburn-automow-2011.pdf?dl=0)
+
+<img class="project-img" src="https://farm2.staticflickr.com/1108/4602791365_7553c742b6.jpg" alt="Automow 2010" loading="lazy">
+
+- [2010 Competition Overview](https://www.youtube.com/watch?v=Ndlm46tlYno)
+- [2010 Auburn Automow Report](https://www.dropbox.com/s/4ykmpfo3p37u89y/team-report-au-2010.pdf?dl=0)
+- [2010 Report Appendices](https://www.dropbox.com/s/10yzy2z0l186wfk/auburn-appendicies-2010.pdf?dl=0)
+- [2010 Photos](https://www.flickr.com/photos/jckhamken/sets/72157623481904118/) (courtesy of [Chris Khamken](https://ckhamken.github.io/))
 
 ### Lunar Excavator (2010)
 
-<img style="width: 400px; margin-left: 0;" src="http://i.imgur.com/NqxvbqB.jpg" alt="Lunar Excavator"/>
+<img class="project-img" src="https://i.imgur.com/NqxvbqB.jpg" alt="Lunar Excavator" loading="lazy" referrerpolicy="no-referrer">
 
- * [Excavator Entry Video](http://www.youtube.com/watch?v=ruQFH1k-lmY)
- * [Source Code](https://github.com/wjwwood/Auburn-Lunar-Excavator)
+- [Excavator Entry Video](https://www.youtube.com/watch?v=ruQFH1k-lmY)
+- [Source Code](https://github.com/wjwwood/Auburn-Lunar-Excavator)
 
-### [IEEE Southeastern Conference Student Hardware Competition 2009](http://web.archive.org/web/20110915003525/http://hardware.gt-ieee.org:80/southeastcon2009/hardware-competition) (2008-2009)
+### [IEEE Southeastern Conference Student Hardware Competition 2009](https://web.archive.org/web/20110915003525/http://hardware.gt-ieee.org:80/southeastcon2009/hardware-competition) (2008–2009)
 
-<img style="width: 400px; margin-left: 0;" src="http://farm4.staticflickr.com/3477/3305470658_6651c6787c_z.jpg" alt="IEEE Recycling Robot"/>
+<img class="project-img" src="https://farm4.staticflickr.com/3477/3305470658_6651c6787c_z.jpg" alt="IEEE Recycling Robot" loading="lazy">
 
- * [Photo Stream](http://www.flickr.com/photos/jckhamken/sets/72157614361313436/)
- * [360 degree video](http://www.youtube.com/watch?v=4Q9CIewJVJM)
- * [Competition Round #1](http://www.youtube.com/watch?v=D5072cqualw)
- * [Competition Round #2](http://www.youtube.com/watch?v=y-UYFPOnJFw)
- * [Source Code](https://github.com/wjwwood/southeastcon-2009)
+- [Photo Stream](https://www.flickr.com/photos/jckhamken/sets/72157614361313436/)
+- [360-degree Video](https://www.youtube.com/watch?v=4Q9CIewJVJM)
+- [Competition Round #1](https://www.youtube.com/watch?v=D5072cqualw)
+- [Competition Round #2](https://www.youtube.com/watch?v=y-UYFPOnJFw)
+- [Source Code](https://github.com/wjwwood/southeastcon-2009)
 
-Note `http://hardware.gt-ieee.org/southeastcon2009/hardware-competition` is now defunct.
+<p class="project-note">Note: <code>http://hardware.gt-ieee.org/southeastcon2009/hardware-competition</code> is now defunct.</p>
